@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CareerPath AI helps students explore careers, identify skill gaps and plan learning journeys.">
+  <title>CareerPath AI | Discover Your Direction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="CareerPath AI home">
+    <span class="brand-mark">C</span><span>CareerPath<span class="brand-ai"> AI</span></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <nav class="main-nav" id="mainNav">
+    <a class="nav-link active" href="#home">Home</a>
+    <a class="nav-link" href="#guidance">Career Guidance</a>
+    <a class="nav-link" href="#recommend">Career Match</a>
+    <a class="nav-link" href="#roadmap">Learning Path</a>
+    <a class="nav-link" href="#resume">Resume Analyzer</a>
+    <a class="nav-link" href="#performance">Student Insights</a>
+  </nav>
+  <a class="header-cta" href="#guidance">Get started <span>↗</span></a>
+</header>
+
+<main>
+  <section class="hero section-wrap" id="home">
+    <div class="hero-content">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR CAREER JOURNEY STARTS HERE</div>
+      <h1>Find Your Direction.<br><span>Discover Your Potential.</span></h1>
+      <p class="hero-copy">An intelligent career platform designed to help students discover career opportunities, identify skill gaps and build personalized learning journeys.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#guidance">Explore your career <span>→</span></a>
+        <a class="btn btn-quiet" href="#features">Explore features</a>
+      </div>
+      <div class="hero-trust"><span class="avatar-stack"><i>✦</i><i>◎</i><i>⌘</i></span><span>One platform for your next step</span></div>
+    </div>
+    <div class="hero-visual" aria-label="Career growth illustration">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="visual-glow"></div>
+      <div class="visual-core"><div class="core-symbol">✧</div><div class="core-caption">YOUR<br>FUTURE</div></div>
+      <div class="float-card float-card-top"><span class="float-icon cyan">↗</span><div><b>Discover</b><small>Career possibilities</small></div></div>
+      <div class="float-card float-card-right"><span class="float-icon violet">⌁</span><div><b>Build skills</b><small>Close your skill gaps</small></div></div>
+      <div class="float-card float-card-bottom"><span class="float-icon green">✓</span><div><b>Move forward</b><small>One step at a time</small></div></div>
+      <div class="spark spark-a">✦</div><div class="spark spark-b">✧</div><div class="spark spark-c">·</div>
+    </div>
+    <div class="hero-bottom-line"><span>CAREER CLARITY</span><span>SKILL DEVELOPMENT</span><span>STUDENT GROWTH</span></div>
+  </section>
+
+  <section class="stats-strip section-wrap" id="features">
+    <div><strong>6</strong><span>Career domains</span></div>
+    <div><strong>5</strong><span>Student-focused tools</span></div>
+    <div><strong>1</strong><span>Connected career journey</span></div>
+    <div class="stats-note">A clearer way to plan what comes next.</div>
+  </section>
+
+  <section class="section-wrap section-block">
+    <div class="section-heading">
+      <div><div class="eyebrow muted">YOUR CAREER TOOLKIT</div><h2>Everything you need to<br><span>move forward.</span></h2></div>
+      <p>From exploring possibilities to preparing your profile, bring your career planning into one focused workspace.</p>
+    </div>
+    <div class="feature-grid">
+      <a class="feature-card feature-blue" href="#guidance"><div class="feature-top"><span class="feature-icon">◎</span><span class="card-arrow">↗</span></div><h3>AI Career Guidance</h3><p>Explore career directions aligned with your education, interests and goals.</p><span class="card-link">Explore guidance <b>→</b></span></a>
+      <a class="feature-card feature-purple" href="#recommend"><div class="feature-top"><span class="feature-icon">✳</span><span class="card-arrow">↗</span></div><h3>Career Recommendation</h3><p>Compare your current skills with career profiles and identify areas to develop.</p><span class="card-link">Find your match <b>→</b></span></a>
+      <a class="feature-card feature-green" href="#roadmap"><div class="feature-top"><span class="feature-icon">⌁</span><span class="card-arrow">↗</span></div><h3>Personalized Learning Path</h3><p>Follow a structured roadmap of topics and practical milestones for a target role.</p><span class="card-link">Build a roadmap <b>→</b></span></a>
+      <a class="feature-card feature-orange" href="#resume"><div class="feature-top"><span class="feature-icon">▤</span><span class="card-arrow">↗</span></div><h3>Resume Analyzer</h3><p>Review skill keywords and receive practical suggestions to strengthen your resume.</p><span class="card-link">Review your resume <b>→</b></span></a>
+      <a class="feature-card feature-cyan" href="#performance"><div class="feature-top"><span class="feature-icon">▥</span><span class="card-arrow">↗</span></div><h3>Student Performance Insights</h3><p>Explore an indicative performance estimate and see where extra focus may help.</p><span class="card-link">View student insights <b>→</b></span></a>
+      <div class="feature-card feature-dark"><div class="feature-top"><span class="feature-icon">✦</span><span class="coming-tag">YOUR NEXT STEP</span></div><h3>Your journey, connected.</h3><p>Discover a direction, understand the skills it needs and turn your learning into progress.</p><a class="card-link" href="#guidance">Start exploring <b>→</b></a></div>
+    </div>
+  </section>
+
+  <section class="section-wrap tool-section" id="guidance">
+    <div class="section-heading compact"><div><div class="eyebrow muted">01 / EXPLORE</div><h2>Career <span>Guidance</span></h2></div><p>Start with what interests you. Explore career directions that connect with your goals.</p></div>
+    <div class="tool-panel two-col">
+      <div class="tool-intro"><div class="tool-icon">◎</div><h3>Find a direction that feels right.</h3><p>Share a few details to see suggested career areas. Treat these as starting points for further research, not fixed decisions.</p><ul class="check-list"><li>Explore career areas</li><li>Connect interests with possible roles</li><li>See practical next steps</li></ul></div>
+      <form id="guidanceForm" class="form-card">
+        <label>Education / study area<select name="education" required><option value="">Choose your study area</option><option>Electronics and Communication Engineering</option><option>Computer Science Engineering</option><option>Electrical Engineering</option><option>Mechanical Engineering</option><option>Information Technology</option><option>Other</option></select></label>
+        <label>Area of interest<select name="interest" required><option value="">Choose an interest</option><option>VLSI & Semiconductors</option><option>Embedded & IoT</option><option>Software Development</option><option>AI & Machine Learning</option><option>Data & Analytics</option><option>Cybersecurity</option></select></label>
+        <label>Your current goal<select name="goal" required><option value="">Choose your goal</option><option>Prepare for a job</option><option>Pursue higher studies</option><option>Explore research</option><option>Build a product or startup</option></select></label>
+        <button class="btn btn-primary full" type="submit">Explore career directions <span>→</span></button>
+        <div class="result-box" id="guidanceResult" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section-wrap tool-section" id="recommend">
+    <div class="section-heading compact"><div><div class="eyebrow muted">02 / FIND YOUR FIT</div><h2>Career <span>Recommendation</span></h2></div><p>Select the skills you already have. Compare them with sample career skill profiles.</p></div>
+    <div class="tool-panel">
+      <div class="tool-intro inline"><div class="tool-icon">✳</div><div><h3>Turn your skills into possibilities.</h3><p>Choose all skills that describe your current experience. You can select more than one.</p></div></div>
+      <form id="recommendForm">
+        <div class="skill-picker">
+          {% for skill in skills %}
+          <label class="skill-option"><input type="checkbox" name="skills" value="{{ skill }}"><span>{{ skill }}</span></label>
+          {% endfor %}
+        </div>
+        <button class="btn btn-primary" type="submit">Find matching careers <span>→</span></button>
+      </form>
+      <div class="results-grid" id="recommendResult" aria-live="polite"></div>
+      <p class="fine-print">Match percentages represent skill overlap with predefined example profiles. They are not job-placement probabilities or outputs from a trained career-prediction model.</p>
+    </div>
+  </section>
+
+  <section class="section-wrap tool-section" id="roadmap">
+    <div class="section-heading compact"><div><div class="eyebrow muted">03 / PLAN YOUR GROWTH</div><h2>Learning <span>Path</span></h2></div><p>Break a long-term career goal into manageable learning milestones.</p></div>
+    <div class="tool-panel roadmap-layout">
+      <div class="tool-intro"><div class="tool-icon">⌁</div><h3>Progress, one milestone at a time.</h3><p>Select a target role to view a suggested learning sequence. Adapt it to your current level and available time.</p>
+        <label class="select-label">Target career<select id="roadmapCareer"><option>VLSI Design Engineer</option><option>Embedded Systems Engineer</option><option>Software Developer</option><option>AI / Machine Learning Engineer</option><option>Data Analyst</option><option>Cybersecurity Analyst</option></select></label>
+        <button class="btn btn-primary" id="roadmapButton" type="button">Generate my roadmap <span>→</span></button>
+      </div>
+      <div class="roadmap-result" id="roadmapResult"><div class="empty-state"><span>✧</span><b>Your roadmap will appear here</b><small>Choose a target career and generate your learning path.</small></div></div>
+    </div>
+  </section>
+
+  <section class="section-wrap tool-section" id="resume">
+    <div class="section-heading compact"><div><div class="eyebrow muted">04 / STRENGTHEN YOUR PROFILE</div><h2>Resume <span>Analyzer</span></h2></div><p>Review your resume content for selected skill keywords and practical improvements.</p></div>
+    <div class="tool-panel two-col">
+      <div class="tool-intro"><div class="tool-icon">▤</div><h3>Make your strengths easier to see.</h3><p>Upload a text-based PDF or TXT file, or paste your resume content. Your text is processed by this local application and is not saved to a database.</p><ul class="check-list"><li>Identify listed skill keywords</li><li>Check for projects and education sections</li><li>Get actionable writing suggestions</li></ul></div>
+      <form id="resumeForm" class="form-card">
+        <label>Upload resume <span class="label-muted">(PDF or TXT)</span><input type="file" name="resume_file" accept=".pdf,.txt"></label>
+        <div class="upload-note">or paste your resume text below</div>
+        <label>Resume content<textarea name="resume_text" rows="7" placeholder="Paste your resume text here..."></textarea></label>
+        <button class="btn btn-primary full" type="submit">Analyze resume <span>→</span></button>
+        <div class="result-box" id="resumeResult" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section-wrap tool-section" id="performance">
+    <div class="section-heading compact"><div><div class="eyebrow muted">05 / UNDERSTAND YOUR PROGRESS</div><h2>Student <span>Insights</span></h2></div><p>Enter your current study indicators to receive an indicative performance estimate.</p></div>
+    <div class="tool-panel two-col">
+      <div class="tool-intro"><div class="tool-icon">▥</div><h3>Understand the signals. Plan your next move.</h3><p>This prototype uses a Random Forest regression model trained on a bundled synthetic demonstration dataset. It is for software demonstration only, not a validated academic assessment.</p><div class="notice-box">Please do not use this estimate for grading, admissions or other high-stakes decisions.</div></div>
+      <form id="performanceForm" class="form-card">
+        <div class="range-row"><label for="attendance">Attendance</label><output id="attendanceOut">80%</output></div><input id="attendance" name="attendance" type="range" min="0" max="100" value="80">
+        <div class="range-row"><label for="assignment">Assignment performance</label><output id="assignmentOut">75%</output></div><input id="assignment" name="assignment" type="range" min="0" max="100" value="75">
+        <div class="range-row"><label for="internal_exam">Internal exam performance</label><output id="examOut">70%</output></div><input id="internal_exam" name="internal_exam" type="range" min="0" max="100" value="70">
+        <div class="range-row"><label for="study_hours">Daily study hours</label><output id="hoursOut">3 hrs</output></div><input id="study_hours" name="study_hours" type="range" min="0" max="12" value="3">
+        <button class="btn btn-primary full" type="submit">Generate student insights <span>→</span></button>
+        <div class="result-box" id="performanceResult" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="closing-cta section-wrap">
+    <div><div class="eyebrow">YOUR NEXT CHAPTER STARTS NOW</div><h2>Small steps today.<br><span>Stronger possibilities tomorrow.</span></h2><p>Explore your interests, build your skills and keep moving towards a career that matters to you.</p></div>
+    <a class="btn btn-light" href="#guidance">Begin your journey <span>→</span></a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <a class="brand footer-brand" href="#home"><span class="brand-mark">C</span><span>CareerPath<span class="brand-ai"> AI</span></span></a>
+  <p>AI-Powered Education &amp; Career Intelligence Platform</p>
+  <p>Discover your skills. Explore opportunities. Build your future.</p>
+  <div class="footer-bottom"><span>© 2026 CareerPath AI | Student Innovation Project</span><a href="#home">Back to top ↑</a></div>
+</footer>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
