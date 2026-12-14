@@ -1,0 +1,15 @@
+Abc Student
+Email: abc@example.test
+
+EDUCATION
+B.Tech in Computer Science Engineering — Example Institute
+
+TECHNICAL SKILLS
+Python, SQL, HTML, CSS, JavaScript, Git, Data Analysis
+
+PROJECTS
+Student Result Dashboard
+Built a small Python and SQL project to explore sample academic records.
+
+EXPERIENCE
+Academic project team member; collaborated on documentation and testing.
